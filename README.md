@@ -32,5 +32,4 @@ cheat sheets, anti strats, match videos and Tekken 7, still need the keys.
 
 ## License
 
-You are not allowed to copy, distribute the code in this repository without explicit permission.
-The data the website exposes can be used, we just appreciate that you give credit to tekkendocs.com and rbnorway.org where you are using the data.
+this is for learning purposes right now, and i credit tekkendocs via sources with my personal fgdocs project.
